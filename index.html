@@ -11,6 +11,7 @@
     <script src="jsPsych/plugin-survey-text.js"></script>
     <script src="jsPsych/plugin-survey-multi-select.js"></script>
     <script src="jsPsych/plugin-survey-html-form.js"></script>
+    <script src="jsPsych/plugin-survey-multi-select.js"></script>
     <script src="jsPsych/plugin-survey-multi-choice.js"></script>
     <script src="jsPsych/plugin-association-slider_AC.js"></script>
     <script src="jsPsych/plugin-fullscreen.js"></script>
@@ -87,9 +88,12 @@
         // SONA data batch 2 = 3xUExfScneqA
         const experiment_id = "3xUExfScneqA";
 
-        const condition_num = await jsPsychPipe.getCondition(experiment_id);
+        //Conditions from data pipe
+        //const condition_num = await jsPsychPipe.getCondition(experiment_id);
 
-        //const condition_num = 0;
+
+        //Fill bins
+        const condition_num = 2;
 
         // Make sure the returned condition is valid.
         const assigned_condition = Number(condition_num);
